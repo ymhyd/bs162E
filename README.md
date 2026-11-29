@@ -1,5 +1,3 @@
-# bs162E
-bs162E基于RAG的电商售后知识库问答系统源码 Java SpringBoot3 Vue3
 ## 源码问题查看主页咨询
 
 ### 一、关键词
